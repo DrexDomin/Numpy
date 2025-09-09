@@ -1,0 +1,16 @@
+import numpy as np
+
+mi_lista = [1, 2, 3, 4, 5, 6]
+mi_arreglo = np.array(mi_lista)
+print("Lista:", mi_arreglo)
+
+matriz = np.array([[1, 2, 3], [4, 5, 6]])
+print(matriz)
+
+a = np.array([1, 2, 3])
+b = np.array([4, 5, 6])
+suma = a + b
+print("Los resultados de las sumas son:", suma)  
+
+multiplicacion = a * 2
+print("El resultado de las multiplicaciones es:", multiplicacion) 
